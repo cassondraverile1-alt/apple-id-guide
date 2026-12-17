@@ -1,0 +1,2631 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Apple ID Гайд" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Пополнение Apple ID через подарочную карту</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg-page: #f5f5f7;
+      --bg-ambient-start: #ffffff;
+      --bg-ambient-mid: #f5f5f7;
+      --bg-ambient-end: #ebebf0;
+      --orb-1-a: #a8d5ff;
+      --orb-1-b: #d4e8ff;
+      --orb-2-a: #d8d4ff;
+      --orb-2-b: #e7e4ff;
+      --orb-3-a: #ffd8b8;
+      --orb-3-b: #ffe8d6;
+      --orb-opacity: 0.55;
+      --orb-opacity-3: 0.35;
+
+      --text-primary: #1d1d1f;
+      --text-secondary: #6e6e73;
+      --text-strong: #000000;
+
+      --apple-blue: #0071e3;
+      --apple-blue-hover: #0077ed;
+      --apple-green: #34c759;
+      --apple-green-text: #1b7a34;
+      --apple-green-checked-text: #1f6e33;
+      --apple-orange: #ff9500;
+      --apple-red: #ff3b30;
+      --apple-indigo: #5856d6;
+
+      --glass-bg: rgba(255, 255, 255, 0.74);
+      --glass-border: rgba(255, 255, 255, 0.92);
+      --glass-shadow: 0 24px 60px rgba(0, 0, 0, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      --sheen-gradient: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.15) 45%, rgba(255,255,255,0.75) 100%);
+
+      --pill-bg: rgba(255, 255, 255, 0.8);
+      --pill-border: rgba(255, 255, 255, 0.95);
+      --pill-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+
+      --menu-bg: rgba(255, 255, 255, 0.92);
+      --menu-border: rgba(0, 0, 0, 0.08);
+      --menu-hover: rgba(0, 113, 227, 0.09);
+
+      --hero-icon-bg: linear-gradient(145deg, #ffffff, #eef3fa);
+      --hero-icon-border: rgba(255, 255, 255, 0.95);
+      --hero-icon-inset: inset 0 1px 0 #ffffff;
+
+      --surface-card: rgba(255, 255, 255, 0.82);
+      --surface-card-hover: rgba(255, 255, 255, 0.98);
+      --surface-card-border: rgba(255, 255, 255, 0.95);
+      --surface-box: rgba(255, 255, 255, 0.7);
+      --surface-box-border: rgba(255, 255, 255, 0.92);
+
+      --region-reco-bg: linear-gradient(135deg, rgba(88,86,214,0.1), rgba(0,113,227,0.08));
+      --region-reco-border: rgba(88,86,214,0.28);
+
+      --warn-bg: linear-gradient(135deg, rgba(255, 149, 0, 0.14), rgba(255, 59, 48, 0.1));
+      --warn-border: rgba(255, 122, 0, 0.45);
+      --warn-shadow: 0 10px 26px rgba(255, 115, 0, 0.1);
+      --warn-header: #c93400;
+      --warn-text: #2c1608;
+      --warn-badge-bg: #ff6b00;
+      --warn-badge-shadow: 0 4px 12px rgba(255, 107, 0, 0.3);
+
+      --crit-bg: linear-gradient(135deg, rgba(255, 59, 48, 0.14), rgba(255, 149, 0, 0.1));
+      --crit-border: rgba(255, 59, 48, 0.5);
+      --crit-shadow: 0 10px 28px rgba(255, 59, 48, 0.12);
+      --crit-header: #c71f16;
+
+      --check-item-bg: rgba(255, 255, 255, 0.88);
+      --check-item-hover: #ffffff;
+      --check-item-border: rgba(255, 149, 0, 0.3);
+      --check-circle-border: #ff8800;
+      --check-checked-bg: rgba(242, 253, 245, 0.96);
+      --check-checked-border: rgba(52, 199, 89, 0.55);
+
+      --step-bg: rgba(255, 255, 255, 0.8);
+      --step-hover-bg: rgba(255, 255, 255, 0.98);
+      --step-border: rgba(255, 255, 255, 0.95);
+
+      --addr-panel-bg: rgba(0, 113, 227, 0.06);
+      --addr-panel-border: rgba(0, 113, 227, 0.18);
+      --copy-box-bg: rgba(255, 255, 255, 0.92);
+      --copy-box-border: rgba(255, 255, 255, 0.98);
+      --pill-code-color: var(--apple-blue);
+
+      --success-box-bg: rgba(52, 199, 89, 0.1);
+      --success-box-border: rgba(52, 199, 89, 0.35);
+      --redeem-demo-bg: linear-gradient(135deg, rgba(52, 199, 89, 0.12), rgba(0, 113, 227, 0.08));
+
+      --faq-bg: rgba(255, 255, 255, 0.78);
+      --faq-open-bg: #ffffff;
+      --faq-border: rgba(0, 0, 0, 0.08);
+      --faq-open-border: rgba(0, 113, 227, 0.38);
+
+      --trouble-bg: rgba(255, 255, 255, 0.84);
+      --trouble-open-bg: #ffffff;
+      --trouble-border: rgba(255, 59, 48, 0.25);
+      --trouble-open-border: rgba(255, 59, 48, 0.55);
+
+      --banner-bg: rgba(0, 113, 227, 0.08);
+      --banner-border: rgba(0, 113, 227, 0.22);
+
+      --nav-btn-bg: rgba(255, 255, 255, 0.84);
+      --nav-btn-hover-bg: #ffffff;
+      --nav-btn-border: rgba(255, 255, 255, 0.95);
+      --dots-bar-bg: rgba(255, 255, 255, 0.76);
+      --dots-bar-border: rgba(255, 255, 255, 0.95);
+      --dot-inactive: rgba(29, 29, 31, 0.22);
+
+      --ios-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --ios-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #0b0c10;
+        --bg-ambient-start: #14161f;
+        --bg-ambient-mid: #0c0d12;
+        --bg-ambient-end: #07080b;
+        --orb-1-a: #0a4c8c;
+        --orb-1-b: #162e54;
+        --orb-2-a: #3b2f8c;
+        --orb-2-b: #1e1945;
+        --orb-3-a: #7a3c0c;
+        --orb-3-b: #3d1e07;
+        --orb-opacity: 0.42;
+        --orb-opacity-3: 0.26;
+
+        --text-primary: #f5f5f7;
+        --text-secondary: #a1a1aa;
+        --text-strong: #ffffff;
+
+        --apple-blue: #2997ff;
+        --apple-blue-hover: #40a3ff;
+        --apple-green: #30d158;
+        --apple-green-text: #5be07c;
+        --apple-green-checked-text: #6ee78b;
+        --apple-orange: #ff9f0a;
+        --apple-red: #ff453a;
+        --apple-indigo: #7d7aff;
+
+        --glass-bg: rgba(24, 26, 34, 0.76);
+        --glass-border: rgba(255, 255, 255, 0.13);
+        --glass-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+        --sheen-gradient: linear-gradient(135deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0.03) 45%, rgba(255,255,255,0.12) 100%);
+
+        --pill-bg: rgba(28, 30, 39, 0.8);
+        --pill-border: rgba(255, 255, 255, 0.14);
+        --pill-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+
+        --menu-bg: rgba(30, 32, 42, 0.94);
+        --menu-border: rgba(255, 255, 255, 0.14);
+        --menu-hover: rgba(41, 151, 255, 0.16);
+
+        --hero-icon-bg: linear-gradient(145deg, #282b38, #191b24);
+        --hero-icon-border: rgba(255, 255, 255, 0.14);
+        --hero-icon-inset: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+
+        --surface-card: rgba(32, 35, 46, 0.8);
+        --surface-card-hover: rgba(42, 46, 60, 0.94);
+        --surface-card-border: rgba(255, 255, 255, 0.1);
+        --surface-box: rgba(28, 31, 41, 0.74);
+        --surface-box-border: rgba(255, 255, 255, 0.1);
+
+        --region-reco-bg: linear-gradient(135deg, rgba(125,122,255,0.18), rgba(41,151,255,0.14));
+        --region-reco-border: rgba(125,122,255,0.34);
+
+        --warn-bg: linear-gradient(135deg, rgba(255, 159, 10, 0.16), rgba(255, 69, 58, 0.12));
+        --warn-border: rgba(255, 159, 10, 0.42);
+        --warn-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+        --warn-header: #ffb340;
+        --warn-text: #f5e6d3;
+        --warn-badge-bg: #ff9f0a;
+        --warn-badge-shadow: 0 4px 12px rgba(255, 159, 10, 0.3);
+
+        --crit-bg: linear-gradient(135deg, rgba(255, 69, 58, 0.18), rgba(255, 159, 10, 0.12));
+        --crit-border: rgba(255, 69, 58, 0.48);
+        --crit-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+        --crit-header: #ff6961;
+
+        --check-item-bg: rgba(32, 35, 46, 0.85);
+        --check-item-hover: rgba(42, 46, 60, 0.96);
+        --check-item-border: rgba(255, 159, 10, 0.3);
+        --check-circle-border: #ff9f0a;
+        --check-checked-bg: rgba(48, 209, 88, 0.14);
+        --check-checked-border: rgba(48, 209, 88, 0.5);
+
+        --step-bg: rgba(32, 35, 46, 0.8);
+        --step-hover-bg: rgba(42, 46, 60, 0.96);
+        --step-border: rgba(255, 255, 255, 0.1);
+
+        --addr-panel-bg: rgba(41, 151, 255, 0.1);
+        --addr-panel-border: rgba(41, 151, 255, 0.25);
+        --copy-box-bg: rgba(22, 24, 32, 0.92);
+        --copy-box-border: rgba(255, 255, 255, 0.12);
+        --pill-code-color: #64b5ff;
+
+        --success-box-bg: rgba(48, 209, 88, 0.13);
+        --success-box-border: rgba(48, 209, 88, 0.35);
+        --redeem-demo-bg: linear-gradient(135deg, rgba(48, 209, 88, 0.14), rgba(41, 151, 255, 0.12));
+
+        --faq-bg: rgba(32, 35, 46, 0.78);
+        --faq-open-bg: rgba(38, 42, 55, 0.96);
+        --faq-border: rgba(255, 255, 255, 0.1);
+        --faq-open-border: rgba(41, 151, 255, 0.45);
+
+        --trouble-bg: rgba(32, 35, 46, 0.82);
+        --trouble-open-bg: rgba(38, 42, 55, 0.96);
+        --trouble-border: rgba(255, 69, 58, 0.28);
+        --trouble-open-border: rgba(255, 69, 58, 0.55);
+
+        --banner-bg: rgba(41, 151, 255, 0.12);
+        --banner-border: rgba(41, 151, 255, 0.28);
+
+        --nav-btn-bg: rgba(28, 30, 39, 0.84);
+        --nav-btn-hover-bg: rgba(40, 44, 58, 0.96);
+        --nav-btn-border: rgba(255, 255, 255, 0.14);
+        --dots-bar-bg: rgba(28, 30, 39, 0.78);
+        --dots-bar-border: rgba(255, 255, 255, 0.12);
+        --dot-inactive: rgba(245, 245, 247, 0.24);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html, body {
+      min-height: 100%;
+      width: 100%;
+      max-width: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.4s ease, color 0.35s ease;
+    }
+
+    /* Top Reading Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      z-index: 50;
+      background: rgba(128, 128, 128, 0.12);
+      pointer-events: none;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 16.666%;
+      border-radius: 0 999px 999px 0;
+      background: linear-gradient(90deg, var(--apple-blue), var(--apple-indigo), var(--apple-green));
+      transition: width 0.56s var(--ios-spring);
+      box-shadow: 0 0 10px rgba(0, 113, 227, 0.45);
+    }
+
+    /* Ambient Liquid Glass Orbs */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 0%, var(--bg-ambient-start) 0%, var(--bg-ambient-mid) 65%, var(--bg-ambient-end) 100%);
+      transition: background 0.45s ease;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(75px);
+      opacity: var(--orb-opacity);
+      animation: floatOrb 18s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    .orb-1 {
+      width: 440px;
+      height: 440px;
+      background: linear-gradient(135deg, var(--orb-1-a), var(--orb-1-b));
+      top: -120px;
+      left: -80px;
+    }
+
+    .orb-2 {
+      width: 380px;
+      height: 380px;
+      background: linear-gradient(135deg, var(--orb-2-a), var(--orb-2-b));
+      bottom: -100px;
+      right: -60px;
+      animation-delay: -6s;
+    }
+
+    .orb-3 {
+      width: 300px;
+      height: 300px;
+      background: linear-gradient(135deg, var(--orb-3-a), var(--orb-3-b));
+      top: 45%;
+      left: 55%;
+      opacity: var(--orb-opacity-3);
+      animation-delay: -11s;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(28px, -22px, 0) scale(1.06); }
+    }
+
+    /* App Shell with iOS Safe Area insets */
+    .app-wrapper {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: calc(18px + env(safe-area-inset-top)) calc(18px + env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) calc(18px + env(safe-area-inset-left));
+      overflow-x: clip;
+      animation: appAppear 0.7s var(--ios-spring) both;
+    }
+
+    @keyframes appAppear {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 14px, 0) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+
+    /* Top Header */
+    .top-bar {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      padding: 6px 2px 14px;
+      z-index: 20;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: var(--pill-shadow);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      white-space: nowrap;
+      transition: transform 0.35s var(--ios-bounce);
+    }
+
+    .brand-badge:hover {
+      transform: scale(1.03);
+    }
+
+    .brand-badge svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--text-primary);
+      flex-shrink: 0;
+    }
+
+    /* Interactive Step Counter / Quick Jump Menu */
+    .step-menu-wrap {
+      position: relative;
+    }
+
+    .step-counter {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      box-shadow: var(--pill-shadow);
+      white-space: nowrap;
+      cursor: pointer;
+      transition: transform 0.3s var(--ios-bounce), color 0.25s ease, background 0.25s ease;
+    }
+
+    .step-counter:hover {
+      color: var(--text-primary);
+      transform: scale(1.03);
+    }
+
+    .step-counter:active {
+      transform: scale(0.95);
+    }
+
+    .step-counter.pulse {
+      transform: scale(1.06);
+    }
+
+    .step-counter svg {
+      width: 14px;
+      height: 14px;
+      transition: transform 0.35s var(--ios-spring);
+    }
+
+    .step-menu-wrap.open .step-counter svg {
+      transform: rotate(180deg);
+    }
+
+    .quick-menu {
+      position: absolute;
+      top: calc(100% + 8px);
+      right: 0;
+      min-width: 248px;
+      padding: 6px;
+      border-radius: 18px;
+      background: var(--menu-bg);
+      border: 1px solid var(--menu-border);
+      backdrop-filter: blur(28px) saturate(180%);
+      -webkit-backdrop-filter: blur(28px) saturate(180%);
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.16);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      opacity: 0;
+      transform: translate3d(0, -8px, 0) scale(0.94);
+      transform-origin: top right;
+      pointer-events: none;
+      transition: opacity 0.26s var(--ios-spring), transform 0.32s var(--ios-spring);
+      z-index: 30;
+    }
+
+    .step-menu-wrap.open .quick-menu {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+      pointer-events: auto;
+    }
+
+    .quick-menu-item {
+      width: 100%;
+      padding: 10px 12px;
+      border: none;
+      border-radius: 12px;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s var(--ios-spring);
+    }
+
+    .quick-menu-item:hover {
+      background: var(--menu-hover);
+    }
+
+    .quick-menu-item.active {
+      background: var(--menu-hover);
+      color: var(--apple-blue);
+      font-weight: 600;
+    }
+
+    .quick-menu-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      background: rgba(0, 113, 227, 0.12);
+      color: var(--apple-blue);
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .quick-menu-item.active .quick-menu-num {
+      background: var(--apple-blue);
+      color: #ffffff;
+    }
+
+    /* Dismissible iPhone Safari Hint Banner */
+    .safari-hint {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding: 11px 14px;
+      border-radius: 16px;
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      font-size: 13px;
+      line-height: 1.42;
+      color: var(--text-primary);
+      transition: opacity 0.3s ease, transform 0.35s var(--ios-spring), max-height 0.4s var(--ios-spring), margin 0.35s ease, padding 0.35s ease;
+    }
+
+    .safari-hint.hidden {
+      opacity: 0;
+      transform: translateY(-6px) scale(0.98);
+      max-height: 0;
+      margin-bottom: 0;
+      padding-top: 0;
+      padding-bottom: 0;
+      border-width: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .safari-hint-content {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .safari-hint-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background: var(--apple-blue);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .safari-hint-close {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 18px;
+      line-height: 1;
+      padding: 2px 4px;
+      cursor: pointer;
+      flex-shrink: 0;
+      border-radius: 6px;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .safari-hint-close:hover {
+      color: var(--text-primary);
+      transform: scale(1.1);
+    }
+
+    /* Slider Viewport */
+    .slider-viewport {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      overflow: hidden;
+      border-radius: 32px;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(32px) saturate(180%);
+      -webkit-backdrop-filter: blur(32px) saturate(180%);
+      box-shadow: var(--glass-shadow);
+      transition: height 0.52s var(--ios-spring), background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .slider-viewport::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: var(--sheen-gradient);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .slides-track {
+      display: flex;
+      align-items: flex-start;
+      width: 100%;
+      transition: transform 0.58s var(--ios-spring);
+      will-change: transform;
+    }
+
+    .slide {
+      flex: 0 0 100%;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      padding: 32px 30px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      opacity: 0.35;
+      transform: scale(0.965);
+      transition: opacity 0.48s var(--ios-spring), transform 0.56s var(--ios-spring);
+    }
+
+    .slide.is-active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .slide .anim-item {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0) scale(0.985);
+      transition: opacity 0.48s var(--ios-spring), transform 0.55s var(--ios-spring);
+    }
+
+    .slide.is-active .anim-item {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .slide.is-active .anim-item:nth-child(1) { transition-delay: 0.04s; }
+    .slide.is-active .anim-item:nth-child(2) { transition-delay: 0.09s; }
+    .slide.is-active .anim-item:nth-child(3) { transition-delay: 0.14s; }
+    .slide.is-active .anim-item:nth-child(4) { transition-delay: 0.19s; }
+    .slide.is-active .anim-item:nth-child(5) { transition-delay: 0.24s; }
+    .slide.is-active .anim-item:nth-child(6) { transition-delay: 0.29s; }
+
+    @media (max-width: 600px) {
+      .app-wrapper {
+        padding: calc(12px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left));
+      }
+      .slide {
+        padding: 22px 16px 24px;
+        gap: 15px;
+      }
+      .slider-viewport {
+        border-radius: 24px;
+      }
+    }
+
+    /* Slide Header */
+    .slide-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .slide-header > div:last-child {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .hero-icon {
+      flex-shrink: 0;
+      width: 54px;
+      height: 54px;
+      border-radius: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--hero-icon-bg);
+      border: 1px solid var(--hero-icon-border);
+      box-shadow: 0 10px 24px rgba(0, 113, 227, 0.14), var(--hero-icon-inset);
+      color: var(--apple-blue);
+      cursor: pointer;
+      transition: transform 0.38s var(--ios-bounce), box-shadow 0.35s ease;
+    }
+
+    .slide.is-active .hero-icon {
+      animation: iconPop 0.62s var(--ios-bounce) 0.08s both;
+    }
+
+    @keyframes iconPop {
+      0% { transform: scale(0.75) rotate(-8deg); opacity: 0; }
+      100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    }
+
+    .hero-icon:hover { transform: scale(1.08) rotate(-4deg); }
+    .hero-icon:active { transform: scale(0.92); }
+    .hero-icon.indigo { color: var(--apple-indigo); }
+    .hero-icon.green { color: var(--apple-green); }
+    .hero-icon.orange { color: var(--apple-orange); }
+    .hero-icon.red { color: var(--apple-red); }
+
+    .slide-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--apple-blue);
+      margin-bottom: 4px;
+    }
+
+    .slide-title {
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 600px) {
+      .slide-title { font-size: 21px; }
+      .hero-icon { width: 44px; height: 44px; border-radius: 13px; }
+    }
+
+    .lead-text {
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      font-weight: 400;
+    }
+
+    .lead-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Glass Sub-cards */
+    .glass-box {
+      background: var(--surface-box);
+      border: 1px solid var(--surface-box-border);
+      border-radius: 22px;
+      padding: 18px 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .region-reco-box {
+      background: var(--region-reco-bg);
+      border-color: var(--region-reco-border);
+    }
+
+    .region-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--apple-indigo);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .success-box {
+      background: var(--success-box-bg);
+      border-color: var(--success-box-border);
+    }
+
+    .success-box-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--apple-green-text);
+      font-size: 15px;
+    }
+
+    /* Interactive Flow Cards on Slide 1 */
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .flow-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .flow-item {
+      background: var(--surface-card);
+      border: 1px solid var(--surface-card-border);
+      border-radius: 20px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      cursor: pointer;
+      transition: transform 0.36s var(--ios-bounce), box-shadow 0.32s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .flow-item:hover {
+      transform: translateY(-3px);
+      background: var(--surface-card-hover);
+      box-shadow: 0 12px 24px rgba(0, 113, 227, 0.12);
+      border-color: rgba(41, 151, 255, 0.38);
+    }
+
+    .flow-item.expanded {
+      border-color: var(--apple-blue);
+      box-shadow: 0 12px 28px rgba(0, 113, 227, 0.14);
+    }
+
+    .flow-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .flow-icon-pill {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(41, 151, 255, 0.14);
+      color: var(--apple-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.35s var(--ios-bounce), background 0.25s ease, color 0.25s ease;
+    }
+
+    .flow-item:hover .flow-icon-pill,
+    .flow-item.expanded .flow-icon-pill {
+      background: var(--apple-blue);
+      color: #ffffff;
+      transform: scale(1.06);
+    }
+
+    .flow-item h4 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .flow-item p {
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--text-secondary);
+    }
+
+    .flow-extra {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.42s var(--ios-spring), opacity 0.32s ease;
+    }
+
+    .flow-item.expanded .flow-extra {
+      opacity: 1;
+    }
+
+    .flow-extra-inner {
+      padding-top: 10px;
+      margin-top: 4px;
+      border-top: 1px dashed rgba(128, 128, 128, 0.25);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    .mini-link-btn {
+      align-self: flex-start;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(0, 113, 227, 0.12);
+      color: var(--apple-blue);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s var(--ios-bounce);
+    }
+
+    .mini-link-btn:hover {
+      background: var(--apple-blue);
+      color: #fff;
+      transform: scale(1.03);
+    }
+
+    /* Warning & Alert Cards */
+    .warning-card {
+      background: var(--warn-bg);
+      border: 1.5px solid var(--warn-border);
+      border-radius: 22px;
+      padding: 17px 19px;
+      box-shadow: var(--warn-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .warning-card.critical {
+      background: var(--crit-bg);
+      border-color: var(--crit-border);
+      box-shadow: var(--crit-shadow);
+    }
+
+    .warning-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--warn-header);
+      flex-wrap: wrap;
+    }
+
+    .warning-header-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .warning-card.critical .warning-header {
+      color: var(--crit-header);
+    }
+
+    .warning-badge-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--warn-badge-bg);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: var(--warn-badge-shadow);
+    }
+
+    .warning-card.critical .warning-badge-icon {
+      background: var(--apple-red);
+      box-shadow: 0 4px 12px rgba(255, 59, 48, 0.32);
+    }
+
+    .warning-text {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--warn-text);
+      font-weight: 500;
+    }
+
+    .checklist-status-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 149, 0, 0.2);
+      color: var(--warn-header);
+      font-size: 12px;
+      font-weight: 700;
+      transition: background 0.3s ease, color 0.3s ease, transform 0.35s var(--ios-bounce);
+    }
+
+    .checklist-status-pill.done {
+      background: var(--apple-green);
+      color: #ffffff;
+      transform: scale(1.06);
+    }
+
+    /* Checklist Items */
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 15px;
+      background: var(--check-item-bg);
+      border: 1px solid var(--check-item-border);
+      cursor: pointer;
+      transition: transform 0.32s var(--ios-bounce), background 0.25s ease, border-color 0.25s ease;
+      user-select: none;
+    }
+
+    .check-item:hover {
+      background: var(--check-item-hover);
+      transform: translateX(3px);
+    }
+
+    .check-item:active {
+      transform: scale(0.98);
+    }
+
+    .check-item.checked {
+      border-color: var(--check-checked-border);
+      background: var(--check-checked-bg);
+    }
+
+    .check-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid var(--check-circle-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: transparent;
+      transition: transform 0.36s var(--ios-bounce), background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .check-item.checked .check-circle {
+      background: var(--apple-green);
+      border-color: var(--apple-green);
+      color: #ffffff;
+      transform: scale(1.1);
+    }
+
+    .check-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.4;
+    }
+
+    .check-item.checked .check-label {
+      color: var(--apple-green-checked-text);
+    }
+
+    /* Step List with expandable tips */
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 16px;
+      background: var(--step-bg);
+      border: 1px solid var(--step-border);
+      transition: transform 0.32s var(--ios-spring), background 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .step-row.expandable {
+      cursor: pointer;
+    }
+
+    .step-row:hover {
+      background: var(--step-hover-bg);
+      transform: translateX(3px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    }
+
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 9px;
+      background: var(--apple-blue);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-num.green {
+      background: var(--apple-green);
+    }
+
+    .step-content {
+      font-size: 14.5px;
+      line-height: 1.48;
+      color: var(--text-primary);
+      flex: 1;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .step-content strong {
+      font-weight: 600;
+      color: var(--text-strong);
+    }
+
+    .step-tip-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: 6px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(0, 113, 227, 0.1);
+      color: var(--apple-blue);
+      font-size: 11.5px;
+      font-weight: 600;
+      vertical-align: middle;
+    }
+
+    .step-tip-body {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.38s var(--ios-spring), opacity 0.28s ease;
+    }
+
+    .step-row.open .step-tip-body {
+      opacity: 1;
+    }
+
+    .step-tip-inner {
+      margin-top: 8px;
+      padding: 9px 11px;
+      border-radius: 11px;
+      background: rgba(0, 113, 227, 0.06);
+      font-size: 13px;
+      line-height: 1.42;
+      color: var(--text-secondary);
+    }
+
+    /* Address Copy Panel */
+    .address-copy-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 16px;
+      background: var(--addr-panel-bg);
+      border: 1px solid var(--addr-panel-border);
+    }
+
+    .address-copy-meta {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .address-copy-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .address-copy-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .copy-field-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 13px;
+      background: var(--copy-box-bg);
+      border: 1px solid var(--copy-box-border);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .copy-field-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .copy-field-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+    }
+
+    .pill-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--pill-code-color);
+      word-break: break-word;
+    }
+
+    .action-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: none;
+      background: var(--apple-blue);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.32s var(--ios-bounce), background 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .action-chip:hover {
+      background: var(--apple-blue-hover);
+      transform: scale(1.04);
+      box-shadow: 0 6px 16px rgba(41, 151, 255, 0.32);
+    }
+
+    .action-chip:active {
+      transform: scale(0.93);
+    }
+
+    .action-chip.success {
+      background: var(--apple-green);
+      box-shadow: 0 6px 16px rgba(48, 209, 88, 0.32);
+    }
+
+    .action-chip.ghost {
+      background: rgba(128, 128, 128, 0.14);
+      color: var(--text-primary);
+    }
+
+    .action-chip.ghost:hover {
+      background: rgba(128, 128, 128, 0.22);
+      box-shadow: none;
+    }
+
+    /* Benefits Grid */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .benefits-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .benefit-card {
+      background: var(--surface-card);
+      border: 1px solid var(--surface-card-border);
+      border-radius: 20px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.38s var(--ios-bounce), box-shadow 0.3s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-3px);
+      background: var(--surface-card-hover);
+      box-shadow: 0 12px 24px rgba(125, 122, 255, 0.14);
+    }
+
+    .benefit-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      background: rgba(125, 122, 255, 0.16);
+      color: var(--apple-indigo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Universal Accordion (FAQ / Alternatives) */
+    .accordion-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .accordion-item {
+      border-radius: 16px;
+      background: var(--faq-bg);
+      border: 1px solid var(--faq-border);
+      overflow: hidden;
+      transition: border-color 0.28s ease, background 0.28s ease, box-shadow 0.3s ease;
+    }
+
+    .accordion-item.open {
+      background: var(--faq-open-bg);
+      border-color: var(--faq-open-border);
+      box-shadow: 0 8px 20px rgba(0, 113, 227, 0.08);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      padding: 13px 16px;
+      border: none;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    .accordion-chevron {
+      width: 18px;
+      height: 18px;
+      color: var(--text-secondary);
+      flex-shrink: 0;
+      transition: transform 0.4s var(--ios-spring), color 0.28s ease;
+    }
+
+    .accordion-item.open .accordion-chevron {
+      transform: rotate(180deg);
+      color: var(--apple-blue);
+    }
+
+    .accordion-body {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.42s var(--ios-spring), opacity 0.32s ease;
+    }
+
+    .accordion-item.open .accordion-body {
+      opacity: 1;
+    }
+
+    .accordion-body-inner {
+      padding: 0 16px 14px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .accordion-body-inner strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Redeem Simulator */
+    .redeem-demo {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 16px 18px;
+      border-radius: 20px;
+      background: var(--redeem-demo-bg);
+      border: 1px solid var(--success-box-border);
+    }
+
+    .balance-readout {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .balance-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .balance-amount {
+      display: inline-block;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      transform-origin: left center;
+      transition: color 0.35s ease, transform 0.4s var(--ios-bounce);
+    }
+
+    .balance-amount.updated {
+      color: var(--apple-green-text);
+    }
+
+    .balance-amount.pop {
+      transform: scale(1.14);
+    }
+
+    .redeem-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Troubleshooting Accordion */
+    .trouble-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .trouble-item {
+      border-radius: 18px;
+      background: var(--trouble-bg);
+      border: 1.5px solid var(--trouble-border);
+      overflow: hidden;
+      transition: border-color 0.3s ease, box-shadow 0.35s ease, background 0.3s ease;
+    }
+
+    .trouble-item.open {
+      border-color: var(--trouble-open-border);
+      box-shadow: 0 12px 26px rgba(255, 69, 58, 0.14);
+      background: var(--trouble-open-bg);
+    }
+
+    .trouble-trigger {
+      width: 100%;
+      padding: 14px 16px;
+      border: none;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .trouble-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .trouble-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: rgba(255, 69, 58, 0.15);
+      color: var(--apple-red);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .trouble-item.open .trouble-icon {
+      background: var(--apple-red);
+      color: #ffffff;
+    }
+
+    .trouble-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      overflow-wrap: anywhere;
+    }
+
+    .trouble-chevron {
+      width: 20px;
+      height: 20px;
+      color: var(--text-secondary);
+      transition: transform 0.42s var(--ios-spring), color 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .trouble-item.open .trouble-chevron {
+      transform: rotate(180deg);
+      color: var(--apple-red);
+    }
+
+    .trouble-body {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.44s var(--ios-spring), opacity 0.35s ease;
+    }
+
+    .trouble-item.open .trouble-body {
+      opacity: 1;
+    }
+
+    .trouble-body-inner {
+      padding: 0 16px 15px 60px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .trouble-body-inner strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .trouble-body-inner {
+        padding: 0 16px 14px;
+      }
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      padding-top: 16px;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--nav-btn-border);
+      background: var(--nav-btn-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.32s var(--ios-bounce), background 0.25s ease, opacity 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .nav-btn:hover:not(:disabled) {
+      background: var(--nav-btn-hover-bg);
+      transform: translateY(-2px);
+    }
+
+    .nav-btn:active:not(:disabled) {
+      transform: scale(0.93);
+    }
+
+    .nav-btn.primary {
+      background: var(--apple-blue);
+      border-color: var(--apple-blue);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(41, 151, 255, 0.32);
+    }
+
+    .nav-btn.primary:hover:not(:disabled) {
+      background: var(--apple-blue-hover);
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.36;
+      cursor: default;
+    }
+
+    .dots-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 12px;
+      border-radius: 999px;
+      background: var(--dots-bar-bg);
+      border: 1px solid var(--dots-bar-border);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      border: none;
+      background: var(--dot-inactive);
+      cursor: pointer;
+      transition: width 0.42s var(--ios-spring), background 0.3s ease, transform 0.25s var(--ios-bounce);
+    }
+
+    .dot.active {
+      width: 24px;
+      background: var(--apple-blue);
+    }
+
+    @media (max-width: 520px) {
+      .nav-btn span.btn-label { display: none; }
+      .nav-btn { padding: 11px 14px; }
+      .dots-bar { gap: 5px; padding: 9px 10px; }
+      .dot { width: 7px; height: 7px; }
+      .dot.active { width: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="app-wrapper">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="brand-badge">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1.01 2.96 1.07.08 2.16-.53 2.83-1.34z"/>
+        </svg>
+        <span>Apple ID Гайд</span>
+      </div>
+
+      <div class="step-menu-wrap" id="stepMenuWrap">
+        <button type="button" class="step-counter" id="stepCounterBtn" aria-expanded="false" aria-controls="quickMenu">
+          <span id="stepCounterText">Слайд 1 из 6</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </button>
+        <div class="quick-menu" id="quickMenu" role="menu">
+          <button type="button" class="quick-menu-item active" onclick="jumpFromMenu(0)">
+            <span class="quick-menu-num">1</span><span>Принцип работы</span>
+          </button>
+          <button type="button" class="quick-menu-item" onclick="jumpFromMenu(1)">
+            <span class="quick-menu-num">2</span><span>Какой регион выбрать</span>
+          </button>
+          <button type="button" class="quick-menu-item" onclick="jumpFromMenu(2)">
+            <span class="quick-menu-num">3</span><span>Как сменить регион</span>
+          </button>
+          <button type="button" class="quick-menu-item" onclick="jumpFromMenu(3)">
+            <span class="quick-menu-num">4</span><span>Покупка подарочной карты</span>
+          </button>
+          <button type="button" class="quick-menu-item" onclick="jumpFromMenu(4)">
+            <span class="quick-menu-num">5</span><span>Активация кода</span>
+          </button>
+          <button type="button" class="quick-menu-item" onclick="jumpFromMenu(5)">
+            <span class="quick-menu-num">6</span><span>Что может пойти не так</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- iPhone Open in Safari Hint -->
+    <div class="safari-hint" id="safariHint">
+      <div class="safari-hint-content">
+        <div class="safari-hint-icon" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+          </svg>
+        </div>
+        <div>
+          <strong>Открываете файл на iPhone?</strong> Если он открылся в режиме предпросмотра (без плавных анимаций), нажмите <strong>«Поделиться» → «Открыть в Safari»</strong>. Напрямую заставить iOS открывать локальный HTML сразу в браузере система не разрешает.
+        </div>
+      </div>
+      <button type="button" class="safari-hint-close" id="dismissHintBtn" aria-label="Скрыть подсказку" onclick="dismissHint()">×</button>
+    </div>
+
+    <!-- Main Liquid Glass Slider -->
+    <main class="slider-viewport" id="sliderViewport">
+      <div class="slides-track" id="slidesTrack">
+
+        <!-- SLIDE 1 -->
+        <section class="slide is-active" aria-label="Слайд 1">
+          <div class="slide-header anim-item">
+            <div class="hero-icon" title="Подарочная карта Apple">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="8" width="18" height="13" rx="3"/>
+                <path d="M12 8v13"/>
+                <path d="M3 12h18"/>
+                <path d="M12 8H7.5a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8z"/>
+                <path d="M12 8h4.5a2.5 2.5 0 0 0 0-5C13 3 12 8 12 8z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="slide-kicker">Шаг 1 · Принцип работы</div>
+              <h1 class="slide-title">Пополнение Apple ID через подарочную карту</h1>
+            </div>
+          </div>
+
+          <p class="lead-text anim-item">
+            Способ работает <strong>для другого региона Apple ID</strong> (например, США). Нажмите на любую карточку ниже, чтобы раскрыть подробности этапа:
+          </p>
+
+          <div class="flow-grid anim-item">
+            <div class="flow-item" onclick="toggleFlowCard(this)">
+              <div class="flow-top">
+                <div class="flow-icon-pill">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="5" width="20" height="14" rx="3"/>
+                    <line x1="2" y1="10" x2="22" y2="10"/>
+                  </svg>
+                </div>
+              </div>
+              <h4>1. Покупаете код</h4>
+              <p>Приобретаете подарочную карту под выбранный регион аккаунта.</p>
+              <div class="flow-extra">
+                <div class="flow-extra-inner">
+                  <span>Оплачивается обычной российской картой через банк или маркетплейс. Код приходит на почту.</span>
+                  <button type="button" class="mini-link-btn" onclick="event.stopPropagation(); goToSlide(3)">Перейти к покупке →</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flow-item" onclick="toggleFlowCard(this)">
+              <div class="flow-top">
+                <div class="flow-icon-pill">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 11 12 14 22 4"/>
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                  </svg>
+                </div>
+              </div>
+              <h4>2. Вводите в App Store</h4>
+              <p>Активируете полученный код — деньги мгновенно попадают на счёт.</p>
+              <div class="flow-extra">
+                <div class="flow-extra-inner">
+                  <span>Вводится прямо в профиле App Store за 10 секунд, без привязки зарубежных карт.</span>
+                  <button type="button" class="mini-link-btn" onclick="event.stopPropagation(); goToSlide(4)">Как активировать →</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="flow-item" onclick="toggleFlowCard(this)">
+              <div class="flow-top">
+                <div class="flow-icon-pill">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+                  </svg>
+                </div>
+              </div>
+              <h4>3. Оплачиваете сервисы</h4>
+              <p>Подписки, покупки внутри приложений и iCloud+ списываются с баланса.</p>
+              <div class="flow-extra">
+                <div class="flow-extra-inner">
+                  <span>Баланс не сгорает — его можно пополнять заранее на нужную сумму.</span>
+                  <button type="button" class="mini-link-btn" onclick="event.stopPropagation(); goToSlide(1)">Выбрать регион →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="warning-card anim-item">
+            <div class="warning-header">
+              <div class="warning-header-left">
+                <div class="warning-badge-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="12" y1="8" x2="12" y2="12"/>
+                    <line x1="12" y1="16" x2="12.01" y2="16"/>
+                  </svg>
+                </div>
+                <span>Важное условие</span>
+              </div>
+            </div>
+            <div class="warning-text">
+              Подарочные карты для российского региона больше не выпускаются. Чтобы пополнять счёт таким способом, сначала нужно перевести Apple ID на другую страну.
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 2 -->
+        <section class="slide" aria-label="Слайд 2">
+          <div class="slide-header anim-item">
+            <div class="hero-icon indigo" title="Выбор региона">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="slide-kicker" style="color: var(--apple-indigo);">Шаг 2 · Выбор страны</div>
+              <h2 class="slide-title">Какой регион выбрать?</h2>
+            </div>
+          </div>
+
+          <div class="glass-box region-reco-box anim-item">
+            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:8px;">
+              <span style="font-size:19px; font-weight:700; color:var(--text-primary);">Рекомендация: США (United States)</span>
+              <span class="region-pill">Самый универсальный</span>
+            </div>
+            <p class="lead-text" style="font-size:14.5px; color:var(--text-primary);">
+              Оптимальный выбор для повседневного использования: минимум ограничений и максимальная совместимость со всеми сервисами Apple.
+            </p>
+          </div>
+
+          <div class="benefits-grid anim-item">
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </div>
+              <h4 style="font-size:15px; font-weight:700;">Полный App Store</h4>
+              <p style="font-size:13.5px; line-height:1.45; color:var(--text-secondary);">Доступен весь каталог приложений, игр и обновлений без региональных урезаний.</p>
+            </div>
+
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="8" width="18" height="13" rx="3"/>
+                  <path d="M12 8v13"/>
+                  <path d="M3 12h18"/>
+                </svg>
+              </div>
+              <h4 style="font-size:15px; font-weight:700;">Проще найти карты</h4>
+              <p style="font-size:13.5px; line-height:1.45; color:var(--text-secondary);">Подарочные карты США продаются практически в каждом банке и сервисе.</p>
+            </div>
+
+            <div class="benefit-card">
+              <div class="benefit-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </div>
+              <h4 style="font-size:15px; font-weight:700;">Меньше нюансов</h4>
+              <p style="font-size:13.5px; line-height:1.45; color:var(--text-secondary);">Стабильная работа подписок iCloud+, Apple Music, Apple One и покупок в играх.</p>
+            </div>
+          </div>
+
+          <div class="accordion-list anim-item">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)">
+                <span>А что насчёт Турции, Казахстана или других стран?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  Их тоже можно использовать, если вам нужны конкретные локальные цены или у вас уже есть карты этих стран. Но для <strong>США</strong> проще всего найти подарочную карту в любой момент, и там меньше проблем с оплатой подписок.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)">
+                <span>Потеряю ли я фото, контакты или данные при смене региона?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  <strong>Нет.</strong> Ваши фото в iCloud, контакты, заметки, сообщения и установленные приложения остаются на месте. Меняется только магазин App Store и валюта оплаты.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 3 -->
+        <section class="slide" aria-label="Слайд 3">
+          <div class="slide-header anim-item">
+            <div class="hero-icon orange" title="Настройки региона">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="slide-kicker" style="color: var(--apple-orange);">Шаг 3 · Подготовка и смена страны</div>
+              <h2 class="slide-title">Как сменить регион</h2>
+            </div>
+          </div>
+
+          <div class="warning-card anim-item">
+            <div class="warning-header">
+              <div class="warning-header-left">
+                <div class="warning-badge-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                    <line x1="12" y1="9" x2="12" y2="13"/>
+                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                  </svg>
+                </div>
+                <span>Перед сменой обязательно проверьте:</span>
+              </div>
+              <span class="checklist-status-pill" id="checklistStatus">0 из 2</span>
+            </div>
+            <div class="check-list">
+              <div class="check-item" onclick="toggleCheck(this)">
+                <div class="check-circle">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </div>
+                <span class="check-label">Потратить остаток на балансе Apple ID (должен быть 0)</span>
+              </div>
+              <div class="check-item" onclick="toggleCheck(this)">
+                <div class="check-circle">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </div>
+                <span class="check-label">Отменить все подписки и дождаться их окончания</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="steps-list anim-item">
+            <div class="step-row">
+              <div class="step-num">1</div>
+              <div class="step-content">Откройте <strong>Настройки → Apple ID</strong> (ваше имя в самом верху).</div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">2</div>
+              <div class="step-content">Перейдите в раздел <strong>Контент и покупки → Посмотреть</strong>.</div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">3</div>
+              <div class="step-content">Нажмите <strong>Страна/регион</strong> и выберите нужную страну, например <strong>США</strong>.</div>
+            </div>
+            <div class="step-row expandable" onclick="toggleStepTip(this)">
+              <div class="step-num">4</div>
+              <div class="step-content">
+                В способах оплаты обязательно выберите <strong>None (Нет)</strong>.
+                <span class="step-tip-toggle">Почему?</span>
+                <div class="step-tip-body">
+                  <div class="step-tip-inner">
+                    Если выбрать банковскую карту, система попросит карту именно американского банка. Вариант <strong>None</strong> позволяет пополнять счёт только подарочными картами.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">5</div>
+              <div class="step-content">
+                Введите любой реальный адрес выбранной страны. Ниже приведён коммерческий адрес в штате Делавэр (без налога с продаж), разбитый на отдельные поля для удобного копирования:
+                <div class="address-copy-panel">
+                  <div class="address-copy-meta">Уилмингтон, штат Делавэр (Wilmington, DE) · США</div>
+                  <div class="address-copy-grid">
+                    <div class="copy-field-box">
+                      <div class="copy-field-info">
+                        <span class="copy-field-label">Адрес (Street)</span>
+                        <span class="pill-code">1201 N Market St, Wilmington, DE</span>
+                      </div>
+                      <button type="button" class="action-chip" id="copyAddrBtn" onclick="copyTextValue('1201 N Market St, Wilmington, DE', 'copyAddrBtn', 'copyAddrLabel')">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                        </svg>
+                        <span id="copyAddrLabel">Адрес</span>
+                      </button>
+                    </div>
+
+                    <div class="copy-field-box">
+                      <div class="copy-field-info">
+                        <span class="copy-field-label">Индекс (ZIP)</span>
+                        <span class="pill-code">19801</span>
+                      </div>
+                      <button type="button" class="action-chip" id="copyZipBtn" onclick="copyTextValue('19801', 'copyZipBtn', 'copyZipLabel')">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                        </svg>
+                        <span id="copyZipLabel">Индекс</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 4 -->
+        <section class="slide" aria-label="Слайд 4">
+          <div class="slide-header anim-item">
+            <div class="hero-icon green" title="Покупка подарочной карты">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <path d="M16 10a4 4 0 0 1-8 0"/>
+              </svg>
+            </div>
+            <div>
+              <div class="slide-kicker" style="color: var(--apple-green);">Шаг 4 · Покупка кода</div>
+              <h2 class="slide-title">Покупка подарочной карты</h2>
+            </div>
+          </div>
+
+          <p class="lead-text anim-item" style="font-size:15px;">
+            В качестве примера возьмём приложение <strong>Сбербанк Онлайн</strong>:
+          </p>
+
+          <div class="steps-list anim-item">
+            <div class="step-row">
+              <div class="step-num green">1</div>
+              <div class="step-content">Откройте приложение <strong>«Сбербанк Онлайн»</strong>.</div>
+            </div>
+            <div class="step-row">
+              <div class="step-num green">2</div>
+              <div class="step-content">Перейдите в раздел <strong>«Платежи»</strong>.</div>
+            </div>
+            <div class="step-row">
+              <div class="step-num green">3</div>
+              <div class="step-content">Пролистайте до блока <strong>«Отдых и развлечения»</strong> и выберите <strong>«Подписки»</strong>.</div>
+            </div>
+            <div class="step-row">
+              <div class="step-num green">4</div>
+              <div class="step-content">Выберите <strong>Apple Card</strong>, далее <strong>Apple</strong> (с регионом, который указан в вашем Apple ID).</div>
+            </div>
+          </div>
+
+          <div class="warning-card critical anim-item">
+            <div class="warning-header">
+              <div class="warning-header-left">
+                <div class="warning-badge-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                    <line x1="12" y1="9" x2="12" y2="13"/>
+                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                  </svg>
+                </div>
+                <span>Внимание! Проверьте регион перед оплатой</span>
+              </div>
+            </div>
+            <div class="warning-text">
+              Регион подарочной карты должен строго совпадать с вашим регионом в Apple ID. Иначе код не активируется и деньги не дойдут.
+            </div>
+          </div>
+
+          <div class="steps-list anim-item">
+            <div class="step-row">
+              <div class="step-num green">5</div>
+              <div class="step-content">Введите свой <strong>Email</strong>, который используется в Apple ID, выберите сумму и оплатите.</div>
+            </div>
+            <div class="step-row">
+              <div class="step-num green">6</div>
+              <div class="step-content">На вашу почту придёт письмо с <strong>уникальным кодом</strong> погашения.</div>
+            </div>
+          </div>
+
+          <div class="accordion-list anim-item">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)">
+                <span>Где ещё можно купить подарочную карту?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion-body">
+                <div class="accordion-body-inner">
+                  Помимо Сбербанка, карты часто продаются в разделах платежей и подписок других крупных банков, у мобильных операторов, а также на проверенных цифровых площадках с высоким рейтингом и отзывами.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 5 -->
+        <section class="slide" aria-label="Слайд 5">
+          <div class="slide-header anim-item">
+            <div class="hero-icon" title="Активация кода">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <div>
+              <div class="slide-kicker">Шаг 5 · Зачисление средств</div>
+              <h2 class="slide-title">Применение кода в App Store</h2>
+            </div>
+          </div>
+
+          <div class="steps-list anim-item">
+            <div class="step-row">
+              <div class="step-num">1</div>
+              <div class="step-content">Заходите в <strong>App Store</strong> и нажимаете на <strong>иконку профиля</strong> в правом верхнем углу.</div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">2</div>
+              <div class="step-content">Выбираете пункт <strong>«Погасить подарочную карту или код»</strong> (Redeem Gift Card or Code).</div>
+            </div>
+            <div class="step-row expandable" onclick="toggleStepTip(this)">
+              <div class="step-num">3</div>
+              <div class="step-content">
+                Вводите код из письма и подтверждаете.
+                <span class="step-tip-toggle">Совет</span>
+                <div class="step-tip-body">
+                  <div class="step-tip-inner">
+                    Лучше скопировать код целиком из письма и нажать <strong>«Вставить»</strong> в App Store — так вы точно не перепутаете похожие символы (например, цифру 0 и букву O).
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-box success-box anim-item">
+            <div class="success-box-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Готово! После этого деньги сразу появляются на балансе Apple ID.</span>
+            </div>
+          </div>
+
+          <div class="redeem-demo anim-item">
+            <div class="balance-readout">
+              <span class="balance-label">Текущий баланс Apple ID (демо)</span>
+              <span class="balance-amount" id="demoBalance">$0.00</span>
+            </div>
+            <div class="redeem-actions">
+              <button type="button" class="action-chip" id="demoRedeemBtn" onclick="simulateRedeem()">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+                <span id="demoRedeemText">Погасить +$25</span>
+              </button>
+              <button type="button" class="action-chip ghost" id="demoResetBtn" onclick="resetDemoBalance()" style="display:none;">
+                Сбросить
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 6 -->
+        <section class="slide" aria-label="Слайд 6">
+          <div class="slide-header anim-item">
+            <div class="hero-icon red" title="Частые проблемы">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="12" y1="8" x2="12" y2="12"/>
+                <line x1="12" y1="16" x2="12.01" y2="16"/>
+              </svg>
+            </div>
+            <div>
+              <div class="slide-kicker" style="color: var(--apple-red);">Шаг 6 · Разбор ситуаций</div>
+              <h2 class="slide-title">Что может пойти не так?</h2>
+            </div>
+          </div>
+
+          <p class="lead-text anim-item" style="font-size:14.5px;">
+            Нажмите на любой пункт, чтобы посмотреть причину и решение:
+          </p>
+
+          <div class="trouble-list anim-item">
+            <div class="trouble-item open">
+              <button type="button" class="trouble-trigger" onclick="toggleTrouble(this)">
+                <div class="trouble-left">
+                  <div class="trouble-icon">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"/>
+                      <line x1="15" y1="9" x2="9" y2="15"/>
+                      <line x1="9" y1="9" x2="15" y2="15"/>
+                    </svg>
+                  </div>
+                  <span class="trouble-title">Код не активируется</span>
+                </div>
+                <svg class="trouble-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+              <div class="trouble-body" style="max-height: 160px;">
+                <div class="trouble-body-inner">
+                  Почти всегда причина в <strong>несовпадении региона</strong>. Купили карту не для того аккаунта (например, карту США для аккаунта Турции или России) — система её не примет.
+                </div>
+              </div>
+            </div>
+
+            <div class="trouble-item">
+              <button type="button" class="trouble-trigger" onclick="toggleTrouble(this)">
+                <div class="trouble-left">
+                  <div class="trouble-icon">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"/>
+                      <line x1="12" y1="8" x2="12" y2="12"/>
+                      <line x1="12" y1="16" x2="12.01" y2="16"/>
+                    </svg>
+                  </div>
+                  <span class="trouble-title">Не получается сменить регион</span>
+                </div>
+                <svg class="trouble-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+              <div class="trouble-body">
+                <div class="trouble-body-inner">
+                  Обычно виноват <strong>остаток на балансе</strong>, активная подписка или «старые» хвосты в аккаунте. Если вы отменили подписку, но оплаченный срок ещё не закончился — нужно дождаться даты её окончания.
+                </div>
+              </div>
+            </div>
+
+            <div class="trouble-item">
+              <button type="button" class="trouble-trigger" onclick="toggleTrouble(this)">
+                <div class="trouble-left">
+                  <div class="trouble-icon">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="12" y1="1" x2="12" y2="23"/>
+                      <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                  </div>
+                  <span class="trouble-title">Подписка не продлевается даже после пополнения</span>
+                </div>
+                <svg class="trouble-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+              <div class="trouble-body">
+                <div class="trouble-body-inner">
+                  Такое бывает, если сумма недостаточна с учётом <strong>налогов конкретного штата</strong>. Чтобы этого избежать, используйте адрес в безналоговом штате (например, Делавэр на слайде 3) или пополняйте счёт с небольшим запасом.
+                </div>
+              </div>
+            </div>
+
+            <div class="trouble-item">
+              <button type="button" class="trouble-trigger" onclick="toggleTrouble(this)">
+                <div class="trouble-left">
+                  <div class="trouble-icon">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="3" width="7" height="7"/>
+                      <rect x="14" y="3" width="7" height="7"/>
+                      <rect x="14" y="14" width="7" height="7"/>
+                      <rect x="3" y="14" width="7" height="7"/>
+                    </svg>
+                  </div>
+                  <span class="trouble-title">Пропадают некоторые приложения</span>
+                </div>
+                <svg class="trouble-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+              <div class="trouble-body">
+                <div class="trouble-body-inner">
+                  Это не баг, а <strong>региональная особенность</strong>. При смене страны часть локальных приложений (например, некоторые российские банки) может оказаться недоступной для повторной загрузки в этом магазине.
+                </div>
+              </div>
+            </div>
+
+            <div class="trouble-item">
+              <button type="button" class="trouble-trigger" onclick="toggleTrouble(this)">
+                <div class="trouble-left">
+                  <div class="trouble-icon">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                      <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                  </div>
+                  <span class="trouble-title">Письмо с кодом не пришло</span>
+                </div>
+                <svg class="trouble-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+              <div class="trouble-body">
+                <div class="trouble-body-inner">
+                  Сначала проверьте папки <strong>«Спам»</strong> и <strong>«Промоакции»</strong>, а также историю операций в приложении банка — иногда код продублирован прямо в чеке или деталях платежа.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Bottom Controls -->
+    <footer class="bottom-nav">
+      <button type="button" class="nav-btn" id="prevBtn" onclick="prevSlide()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+        <span class="btn-label">Назад</span>
+      </button>
+
+      <div class="dots-bar" id="dotsBar" role="tablist" aria-label="Навигация по слайдам"></div>
+
+      <button type="button" class="nav-btn primary" id="nextBtn" onclick="nextSlide()">
+        <span class="btn-label" id="nextBtnLabel">Далее</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"/>
+        </svg>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    const totalSlides = 6;
+    let currentSlide = 0;
+
+    const track = document.getElementById('slidesTrack');
+    const viewport = document.getElementById('sliderViewport');
+    const progressFill = document.getElementById('progressFill');
+    const stepMenuWrap = document.getElementById('stepMenuWrap');
+    const stepCounterBtn = document.getElementById('stepCounterBtn');
+    const stepCounterText = document.getElementById('stepCounterText');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtnLabel = document.getElementById('nextBtnLabel');
+    const dotsBar = document.getElementById('dotsBar');
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const quickMenuItems = Array.from(document.querySelectorAll('.quick-menu-item'));
+
+    for (let i = 0; i < totalSlides; i++) {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', 'Перейти к слайду ' + (i + 1));
+      dot.addEventListener('click', () => goToSlide(i));
+      dotsBar.appendChild(dot);
+    }
+
+    function updateViewportHeight() {
+      const activeSlide = slides[currentSlide];
+      if (activeSlide) {
+        viewport.style.height = activeSlide.offsetHeight + 'px';
+      }
+    }
+
+    function smoothScrollToTop() {
+      try {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (e) {
+        window.scrollTo(0, 0);
+      }
+    }
+
+    function goToSlide(index, shouldScroll = true) {
+      if (index < 0 || index >= totalSlides) return;
+      currentSlide = index;
+      track.style.transform = 'translate3d(-' + (currentSlide * 100) + '%, 0, 0)';
+      stepCounterText.textContent = 'Слайд ' + (currentSlide + 1) + ' из ' + totalSlides;
+      progressFill.style.width = ((currentSlide + 1) / totalSlides * 100) + '%';
+
+      stepCounterBtn.classList.remove('pulse');
+      void stepCounterBtn.offsetWidth;
+      stepCounterBtn.classList.add('pulse');
+      setTimeout(() => stepCounterBtn.classList.remove('pulse'), 300);
+
+      slides.forEach((s, idx) => s.classList.toggle('is-active', idx === currentSlide));
+      quickMenuItems.forEach((item, idx) => item.classList.toggle('active', idx === currentSlide));
+
+      prevBtn.disabled = currentSlide === 0;
+      nextBtnLabel.textContent = currentSlide === totalSlides - 1 ? 'В начало' : 'Далее';
+
+      dotsBar.querySelectorAll('.dot').forEach((d, idx) => d.classList.toggle('active', idx === currentSlide));
+
+      updateViewportHeight();
+      if (shouldScroll) smoothScrollToTop();
+    }
+
+    function nextSlide() {
+      goToSlide(currentSlide < totalSlides - 1 ? currentSlide + 1 : 0, true);
+    }
+
+    function prevSlide() {
+      if (currentSlide > 0) goToSlide(currentSlide - 1, true);
+    }
+
+    // Quick Menu
+    stepCounterBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = stepMenuWrap.classList.toggle('open');
+      stepCounterBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    function jumpFromMenu(index) {
+      stepMenuWrap.classList.remove('open');
+      stepCounterBtn.setAttribute('aria-expanded', 'false');
+      goToSlide(index, true);
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!stepMenuWrap.contains(e.target)) {
+        stepMenuWrap.classList.remove('open');
+        stepCounterBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Safari Hint Dismiss
+    function dismissHint() {
+      document.getElementById('safariHint').classList.add('hidden');
+      try { localStorage.setItem('appleIdGuideHideHint', '1'); } catch (e) {}
+    }
+
+    try {
+      if (localStorage.getItem('appleIdGuideHideHint') === '1') {
+        document.getElementById('safariHint').classList.add('hidden');
+      }
+    } catch (e) {}
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+      if (e.key === 'Escape') stepMenuWrap.classList.remove('open');
+    });
+
+    // Touch swipe with rubber-band effect
+    let touchStartX = 0;
+    let touchStartY = 0;
+    let isDragging = false;
+    let isHorizontalSwipe = null;
+
+    viewport.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
+      isDragging = true;
+      isHorizontalSwipe = null;
+    }, { passive: true });
+
+    viewport.addEventListener('touchmove', (e) => {
+      if (!isDragging) return;
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      const dy = e.changedTouches[0].screenY - touchStartY;
+
+      if (isHorizontalSwipe === null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
+        isHorizontalSwipe = Math.abs(dx) > Math.abs(dy);
+      }
+
+      if (isHorizontalSwipe) {
+        track.style.transition = 'none';
+        let offsetPx = dx;
+        if ((currentSlide === 0 && dx > 0) || (currentSlide === totalSlides - 1 && dx < 0)) {
+          offsetPx = dx * 0.28;
+        }
+        track.style.transform = 'translate3d(calc(' + (-(currentSlide * 100)) + '% + ' + offsetPx + 'px), 0, 0)';
+      }
+    }, { passive: true });
+
+    viewport.addEventListener('touchend', (e) => {
+      if (!isDragging) return;
+      isDragging = false;
+      track.style.transition = '';
+
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      const dy = e.changedTouches[0].screenY - touchStartY;
+
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+        if (dx < 0 && currentSlide < totalSlides - 1) {
+          goToSlide(currentSlide + 1, true);
+          return;
+        } else if (dx > 0 && currentSlide > 0) {
+          goToSlide(currentSlide - 1, true);
+          return;
+        }
+      }
+      goToSlide(currentSlide, false);
+    }, { passive: true });
+
+    // Expandable Flow Cards on Slide 1
+    function toggleFlowCard(card) {
+      const extra = card.querySelector('.flow-extra');
+      const isExpanded = card.classList.contains('expanded');
+      if (isExpanded) {
+        card.classList.remove('expanded');
+        extra.style.maxHeight = '0px';
+      } else {
+        card.classList.add('expanded');
+        extra.style.maxHeight = extra.scrollHeight + 'px';
+      }
+      setTimeout(updateViewportHeight, 360);
+    }
+
+    // Expandable Step Tips
+    function toggleStepTip(row) {
+      const body = row.querySelector('.step-tip-body');
+      const isOpen = row.classList.contains('open');
+      if (isOpen) {
+        row.classList.remove('open');
+        body.style.maxHeight = '0px';
+      } else {
+        row.classList.add('open');
+        body.style.maxHeight = body.scrollHeight + 'px';
+      }
+      setTimeout(updateViewportHeight, 380);
+    }
+
+    // Universal FAQ / Alternatives Accordion
+    function toggleAccordion(triggerBtn) {
+      const item = triggerBtn.closest('.accordion-item');
+      const body = item.querySelector('.accordion-body');
+      const isOpen = item.classList.contains('open');
+      if (isOpen) {
+        item.classList.remove('open');
+        body.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        body.style.maxHeight = body.scrollHeight + 'px';
+      }
+      setTimeout(updateViewportHeight, 420);
+    }
+
+    // Checklist on Slide 3
+    function toggleCheck(el) {
+      el.classList.toggle('checked');
+      const all = document.querySelectorAll('.check-item');
+      const done = document.querySelectorAll('.check-item.checked').length;
+      const statusPill = document.getElementById('checklistStatus');
+      if (done === all.length) {
+        statusPill.textContent = 'Всё готово ✓';
+        statusPill.classList.add('done');
+      } else {
+        statusPill.textContent = done + ' из ' + all.length;
+        statusPill.classList.remove('done');
+      }
+      updateViewportHeight();
+    }
+
+    // Copy helper
+    const copyTimers = {};
+    function copyTextValue(textToCopy, btnId, labelId) {
+      const btn = document.getElementById(btnId);
+      const label = document.getElementById(labelId);
+      const defaultLabel = label.getAttribute('data-default') || label.textContent;
+      if (!label.getAttribute('data-default')) {
+        label.setAttribute('data-default', defaultLabel);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(textToCopy).catch(() => {});
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = textToCopy;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+
+      if (copyTimers[btnId]) clearTimeout(copyTimers[btnId]);
+      btn.classList.add('success');
+      label.textContent = 'Скопировано';
+      copyTimers[btnId] = setTimeout(() => {
+        btn.classList.remove('success');
+        label.textContent = defaultLabel;
+      }, 2000);
+    }
+
+    // Redeem Simulator
+    let demoBalanceValue = 0;
+    function simulateRedeem() {
+      demoBalanceValue += 25;
+      const balEl = document.getElementById('demoBalance');
+      const btnEl = document.getElementById('demoRedeemBtn');
+      const txtEl = document.getElementById('demoRedeemText');
+      const resetEl = document.getElementById('demoResetBtn');
+
+      balEl.textContent = '$' + demoBalanceValue.toFixed(2);
+      balEl.classList.add('updated', 'pop');
+      btnEl.classList.add('success');
+      txtEl.textContent = 'Применено (+$25)';
+      resetEl.style.display = 'inline-flex';
+
+      setTimeout(() => balEl.classList.remove('pop'), 320);
+      setTimeout(() => {
+        btnEl.classList.remove('success');
+        txtEl.textContent = 'Погасить ещё +$25';
+      }, 1500);
+      updateViewportHeight();
+    }
+
+    function resetDemoBalance() {
+      demoBalanceValue = 0;
+      const balEl = document.getElementById('demoBalance');
+      balEl.textContent = '$0.00';
+      balEl.classList.remove('updated');
+      document.getElementById('demoRedeemText').textContent = 'Погасить +$25';
+      document.getElementById('demoResetBtn').style.display = 'none';
+      updateViewportHeight();
+    }
+
+    // Troubleshooting Accordion on Slide 6
+    function toggleTrouble(triggerBtn) {
+      const item = triggerBtn.closest('.trouble-item');
+      const body = item.querySelector('.trouble-body');
+      const isOpen = item.classList.contains('open');
+
+      document.querySelectorAll('.trouble-item').forEach((other) => {
+        other.classList.remove('open');
+        other.querySelector('.trouble-body').style.maxHeight = '0px';
+      });
+
+      if (!isOpen) {
+        item.classList.add('open');
+        body.style.maxHeight = body.scrollHeight + 'px';
+      }
+
+      setTimeout(updateViewportHeight, 450);
+    }
+
+    window.addEventListener('resize', updateViewportHeight);
+    window.addEventListener('load', () => goToSlide(0, false));
+  </script>
+</body>
+</html>
